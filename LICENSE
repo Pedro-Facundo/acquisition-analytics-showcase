@@ -1,0 +1,31 @@
+Acquisition Analytics — Proprietary, publicly visible for evaluation
+Copyright (c) 2026 Pedro Facundo. All rights reserved.
+
+This repository is made public for a single purpose: to let people read,
+evaluate and discuss the author's work and the architecture of the Acquisition
+Analytics project (for example, recruiters and engineers reviewing a
+portfolio).
+
+You MAY:
+  - view and read this documentation;
+  - open issues and discussions with feedback or questions.
+
+You MAY NOT, without prior written permission from the author:
+  - reproduce or reuse this material, or any substantial part of it, in
+    another project, product or service;
+  - distribute, sublicense or sell it;
+  - use it, in whole or in part, for commercial purposes;
+  - present a derivation as an official Acquisition Analytics product;
+  - train machine-learning models on it.
+
+No open-source license is granted. No patent or trademark rights are granted.
+This repository is the public presentation layer only: the production core,
+complete workflows, operational scripts, campaign policies, dashboards, real
+data and real configuration are kept private and are not included here. See
+NOTICE.md for the full copyright and commercial-use statement.
+
+THE MATERIAL IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES OR
+OTHER LIABILITY ARISING FROM THE USE OF THIS MATERIAL.
+
+For any use beyond reading and evaluation, contact the author.
